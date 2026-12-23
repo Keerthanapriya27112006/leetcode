@@ -1,0 +1,8 @@
+class Solution:
+    def toLowerCase(self, s):
+        result = ""
+
+        for i in s:
+            result += i.lower()
+
+        return result
